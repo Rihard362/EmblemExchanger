@@ -20,9 +20,10 @@
 
 ## Установка
 
-1. Скачайте репозиторий (Code → Download ZIP).
-2. Папку `EmblemExchanger` положите в `World of Warcraft\Interface\AddOns\`.
-3. Перезапустите клиент.
+1. Откройте [Releases](https://github.com/Rihard362/EmblemExchanger/releases/latest) и скачайте архив `EmblemExchanger-v*.zip` (не «Source code»).
+2. Распакуйте его: внутри папка `EmblemExchanger`.
+3. Положите папку `EmblemExchanger` в `World of Warcraft\Interface\AddOns\`.
+4. Перезапустите клиент.
 
 ## Команды
 
