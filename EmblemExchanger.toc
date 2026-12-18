@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: |cffffd100Emblem|r |cfff2f4fcExchanger|r
+## Title-ruRU: |cffffd100Обменник|r |cfff2f4fcэмблем|r
+## Notes: |cfff2f4fcShows what each emblem vendor exchanges for what, right in the merchant window.|r|n|cff9aa3b8Author:|r Rihard|n|cff9aa3b8Version:|r |cffffd1002.1.1|r
+## Notes-ruRU: |cfff2f4fcПоказывает прямо в окне торговца, что на что меняется, и покупает нужное количество эмблем.|r|n|cff9aa3b8Автор:|r Rihard|n|cff9aa3b8Версия:|r |cffffd1002.1.1|r
+## Author: Rihard
+## Version: 2.1.1
+## SavedVariables: EmblemExchangerDB
+
+Core.lua
+Panel.lua
